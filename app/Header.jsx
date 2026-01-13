@@ -44,7 +44,7 @@ export default function Header() {
                 />
               </motion.div>
               <span className="text-xl font-bold tracking-wide bg-gradient-to-r from-white to-red-100 bg-clip-text text-transparent">
-                Dida Foundation
+                Dida Foundation International
               </span>
             </Link>
           </motion.div>
